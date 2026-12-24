@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 const Header = () => {
   return (
@@ -15,12 +15,12 @@ const Header = () => {
           >
             Register
           </Link>
-          <Link
+          <NavLink
             to={"/login"}
             className="w-min border rounded py-2 px-5 bg-blue-600 hover:bg-blue-800 text-white"
           >
             Login
-          </Link>
+          </NavLink>
         </div>
       </div>
     </>
